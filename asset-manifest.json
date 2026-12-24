@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "./static/css/main.e2684934.css",
-    "main.js": "./static/js/main.c3f4575f.js",
+    "main.css": "./static/css/main.0460eb34.css",
+    "main.js": "./static/js/main.e4d91b14.js",
     "static/media/TanyaWedding46.jpg": "./static/media/TanyaWedding46.4bc8d179ac2fcec6ff82.jpg",
     "static/media/TanyaWedding7.jpg": "./static/media/TanyaWedding7.a57c5ee46206ad6aaf91.jpg",
     "static/media/TanyaWedding1.jpg": "./static/media/TanyaWedding1.6244f35c046001a5a2de.jpg",
@@ -61,11 +61,11 @@
     "static/media/Rufina-Bold.ttf": "./static/media/Rufina-Bold.02cec62288c21217bddd.ttf",
     "static/media/Rufina-Regular.ttf": "./static/media/Rufina-Regular.959d561d064c27bff867.ttf",
     "index.html": "./index.html",
-    "main.e2684934.css.map": "./static/css/main.e2684934.css.map",
-    "main.c3f4575f.js.map": "./static/js/main.c3f4575f.js.map"
+    "main.0460eb34.css.map": "./static/css/main.0460eb34.css.map",
+    "main.e4d91b14.js.map": "./static/js/main.e4d91b14.js.map"
   },
   "entrypoints": [
-    "static/css/main.e2684934.css",
-    "static/js/main.c3f4575f.js"
+    "static/css/main.0460eb34.css",
+    "static/js/main.e4d91b14.js"
   ]
 }
