@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.css": "./static/css/main.ef9107eb.css",
+    "main.css": "./static/css/main.e2684934.css",
     "main.js": "./static/js/main.c3f4575f.js",
     "static/media/TanyaWedding46.jpg": "./static/media/TanyaWedding46.4bc8d179ac2fcec6ff82.jpg",
     "static/media/TanyaWedding7.jpg": "./static/media/TanyaWedding7.a57c5ee46206ad6aaf91.jpg",
@@ -54,17 +54,18 @@
     "static/media/LovelaceRegular.otf": "./static/media/LovelaceRegular.13f9fe62b251e0244a9e.otf",
     "static/media/Emitha-Script.ttf": "./static/media/Emitha-Script.4593c945fdd0d58c17de.ttf",
     "static/media/Emitha-Swashes.ttf": "./static/media/Emitha-Swashes.7e16a683e3574a25178f.ttf",
+    "static/media/DreamAvenue.ttf": "./static/media/DreamAvenue.c5cd3fc9b0ec474ff098.ttf",
     "static/media/PoiretOne-Regular.ttf": "./static/media/PoiretOne-Regular.9bf109e97f6294c6fe2b.ttf",
     "static/media/Elsie-Black.ttf": "./static/media/Elsie-Black.5fe40ccdb960b16d7789.ttf",
     "static/media/Elsie-Regular.ttf": "./static/media/Elsie-Regular.01e112884b35dfa34776.ttf",
     "static/media/Rufina-Bold.ttf": "./static/media/Rufina-Bold.02cec62288c21217bddd.ttf",
     "static/media/Rufina-Regular.ttf": "./static/media/Rufina-Regular.959d561d064c27bff867.ttf",
     "index.html": "./index.html",
-    "main.ef9107eb.css.map": "./static/css/main.ef9107eb.css.map",
+    "main.e2684934.css.map": "./static/css/main.e2684934.css.map",
     "main.c3f4575f.js.map": "./static/js/main.c3f4575f.js.map"
   },
   "entrypoints": [
-    "static/css/main.ef9107eb.css",
+    "static/css/main.e2684934.css",
     "static/js/main.c3f4575f.js"
   ]
 }
