@@ -4,8 +4,8 @@ import { useState, useEffect } from 'react';
 import axios from 'axios';
 
 //react has a built in dotenv, so we do not have to install it manually
-const CLIENT_ID = "79e3f01d09a048a0a6384adb134db9ed";
-const CLIENT_SECRET = "5721173d80eb435b839ef571622c2047";
+const CLIENT_ID = "0";
+const CLIENT_SECRET = "0";
 const REDIRECT_URI = "http://rsvp.justinandtanyawedding.com";
 const AUTH_ENDPOINT = "https://accounts.spotify.com/authorize";
 const RESPONSE_TYPE = "token";
