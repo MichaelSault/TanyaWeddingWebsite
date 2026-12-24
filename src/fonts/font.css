@@ -89,3 +89,9 @@
   src: local('Rufina'), url('./Rufina-Bold.ttf') format("truetype");
   font-weight: bold;
 }
+
+@font-face {
+  font-family: 'DreamAvenue';
+  src: url('./DreamAvenue.ttf') format('truetype');
+  font-display: swap;
+}
