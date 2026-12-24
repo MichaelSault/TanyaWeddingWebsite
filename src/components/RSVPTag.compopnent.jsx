@@ -82,7 +82,7 @@ function RSVPTag() {
         });
     };
     
-    const handleSubmit = async(event) => {
+    /* const handleSubmit = async(event) => {
         event.preventDefault();
         console.log(rsvpData);
 
@@ -95,6 +95,20 @@ function RSVPTag() {
         setReturnedFamilyData(familyData);
         console.log(returnedFamilyData);
         handleShow(); 
+    }; */
+
+    const handleSubmit = (event) => {
+        event.preventDefault();
+
+        const { firstName, lastName } = rsvpData;
+        setReturnedFamilyData([{
+            firstName: typeof firstName === 'string' ? firstName.trim() || 'Demo' : 'Demo',
+            lastName: typeof lastName === 'string' ? lastName.trim() || 'Guest' : 'Guest',
+            sikh: 1,
+            civil: 1,
+        }]);
+
+        handleShow();
     };
 
     const submitRSVP = async(event) => {
@@ -125,7 +139,7 @@ function RSVPTag() {
 
     return (
         <>
-            <Modal show={show} onHide={handleClose}>
+            <Modal className='rsvp-modal' show={show} onHide={handleClose}>
             <Modal.Header>
                 <Modal.Title>RSVP</Modal.Title>
             </Modal.Header>

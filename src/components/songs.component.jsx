@@ -18,6 +18,7 @@ function Songs() {
                         <h2 className='song'>Please select a song or two that will get you on the dance floor!</h2>
                         <hr className='hrSongTitle'/>
                         <Spotify/>
+                        <h2 className='song'>(Spotify search not currently active)</h2>
                     </div>
                 </div>
                 <img src={SongPhoto} className='songImageCol' alt="Wedding Photo"/>

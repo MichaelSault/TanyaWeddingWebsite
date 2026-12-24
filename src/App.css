@@ -568,6 +568,26 @@ hr {
   background-color: #c5c9c960;
 }
 
+.rsvp-modal .modal-content {
+  font-family: 'Montserrat', sans-serif;
+}
+
+.rsvp-modal .modal-header .modal-title {
+  font-family: 'Playfair', serif;
+  font-size: 28px;
+}
+
+.rsvp-modal .modal-body .modal-title {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.rsvp-modal .MuiButton-root {
+  font-family: inherit;
+  text-transform: none;
+  color: #5c5a5a;
+}
+
 .scheduleImageSubCol {
   width: 90%;
   min-width: 295px;
